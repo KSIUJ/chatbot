@@ -1,0 +1,6 @@
+# Ustawienia pnpm frontendu - tutaj, bo obraz Dockera (Dockerfile) buduje sie
+# z samego src/frontend, bez katalogu glownego.
+overrides:
+  # rehype-katex i micromark-extension-math wymagaja katex ^0.16, poprawka
+  # GHSA-238p-pmpm-9mq7 jest od 0.18.2 - jedna kopia, ta z dependencies.
+  katex: $katex
