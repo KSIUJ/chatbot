@@ -23,7 +23,7 @@ app = [
     "python-dotenv==1.2.4",
     # Backend API (src/backend/main.py)
     "fastapi==0.165.2",
-    "uvicorn[standard]==0.54.0",
+    "uvicorn[standard]==0.55.0",
     # Data w prompcie systemowym (src/backend/llm/dates.py): strefa Europe/Warsaw
     # takze na Windows i w obrazie slim (bez systemowej bazy stref czasowych)
     "tzdata==2026.6",
@@ -40,7 +40,7 @@ app = [
     "pymupdf4llm==1.28.2",
     # Logowanie OIDC przez Keycloak KSI (src/backend/auth/) - klient HTTP,
     # walidacja podpisanych ID tokenow (JWKS) i szyfrowanie tokenow w bazie
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "joserfc==1.8.0",
     "cryptography==50.0.2",
     # Polaczenie kont z USOS (src/backend/usos/) - podpisy OAuth 1.0a HMAC-SHA1
