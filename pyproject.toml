@@ -46,16 +46,16 @@ app = [
     # Polaczenie kont z USOS (src/backend/usos/) - podpisy OAuth 1.0a HMAC-SHA1
     "oauthlib==4.0.1",
     # Naglowki notatek o KSI (src/backend/rag/sources/ksi/notes.py)
-    "pyyaml==6.0.4",
+    "pyyaml==6.0.5",
 ]
 dev = [
     { include-group = "app" },
     "pytest==9.2.0",
     # scrapery (src/scrapers): HTML z sieci parsuje lxml, OAuth1 do USOS API
     "beautifulsoup4==4.15.0",
-    "soupsieve==4.1.4",
+    "soupsieve==4.1.6",
     "lxml==6.2.1",
     "requests-oauthlib==2.0.0",
-    "pypdf==7.3.1",
+    "pypdf==7.4.2",
     "python-docx==1.2.0",
 ]

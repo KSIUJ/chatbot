@@ -3,3 +3,7 @@ packages:
 # Frontend ma wlasny pnpm-lock.yaml: jego obraz Dockera (src/frontend/Dockerfile)
 # buduje sie z samego src/frontend, bez katalogu glownego.
 sharedWorkspaceLockfile: false
+# To samo co w src/frontend/pnpm-workspace.yaml - inaczej `pnpm install` z katalogu
+# glownego usuwa overrides z lockfile'a frontendu i obraz Dockera sie nie buduje.
+overrides:
+  katex: ^0.19.1
